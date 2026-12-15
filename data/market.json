@@ -1,5 +1,5 @@
 {
-  "last_checked_kst": "2026-12-14T19:28:45+09:00",
+  "last_checked_kst": "2026-12-16T01:24:26+09:00",
   "fx": {
     "date": "2026-10-29",
     "value": 1336.11,
@@ -24,6 +24,12 @@
   "copper_history": [],
   "news": [
     {
+      "title": "LME Weekly Roundup: Aluminium Extends Slide on Supply Recovery; Copper, Zinc Weighed by Hawkish Fed; Tin, Nickel Edge Higher - ChemAnalyst",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaDJLam92STJUUHgtUDQtellNZktGNDQ5Yk9NUW1aTGZxM25RSm4wM1JrT3JDenhUS3pZRGh0dTV2TTM5dlQxTVBDMXUxMjFLekp5VHNCWjNtVl9pNmRPdGVxQ21pejJpQ2ZBYnl1RU5EOWlUQVk0MUtfakF2Q29CX1IwWC1weGgyVlB2bmFEbGhZUFRpQUcyajYtQlZHVVZPOFlqbGN2clY3SFlaS1VhSw?oc=5",
+      "published": "Mon, 14 Dec 2026 20:05:05 GMT",
+      "topic": "LME copper zinc tin supply demand"
+    },
+    {
       "title": "Base metals head to LME Week 2026 with record-low TCs, war-hit supply chains - Fastmarkets",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdms4ZHpVSGFORE1Oa2F5V2dvNzlwLTNlM08zN3NVcHVrdUJ2TVFvNXhoQmVrXy1mMzBBdTFVT2Ztb0tzNE8yM1RRQzI0THg4bjhGamxqdnFvTEVNYUNKLTlucUZnYzFDUFd1X0hSTVNaaGJFaWs3UzY4OS1RMS03R1FCWGpPZWU5QXBWeEFjb0ZrVmtpb2VKZlhIX1NnWmgzN1FZWmdTM2ZmRWlOYnRiZWVNRQ?oc=5",
       "published": "Wed, 14 Oct 2026 07:00:00 GMT",
@@ -36,21 +42,15 @@
       "topic": "LME copper zinc tin supply demand"
     },
     {
-      "title": "London Metal Exchange (LME): Meaning, History & Contracts - Groww",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4d3BDZHNxVTNGaW1sR2N0VGNULUtqandzOFh1bDduYXpNaTRJajdndzZpdEhlM2p5aVF5YXB3NzZhVUdtSmxhUjFUazloc2xrc3BPNWhn?oc=5",
-      "published": "Thu, 10 Dec 2026 07:19:59 GMT",
-      "topic": "LME copper zinc tin supply demand"
-    },
-    {
       "title": "Copper Falls Below $12,000 a Ton as AI Stock Selloff and Rate-Hike Bets Weigh - BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xOVNCTlFOYWZ6dHpoempUUk96RzNGNkU3d2NHN28wWlFoZENHcWxTNmdnNGZ4SXJsZGh4Z2NKWXd2S00xYXppMzc1Y2dkcmtOWFI3NTc1OFIzaTh1TGdLcHpFWDM2Vk1uQ1RtX3FUZy1GUE1qNFE?oc=5",
       "published": "Wed, 25 Nov 2026 08:00:00 GMT",
       "topic": "LME copper zinc tin supply demand"
     },
     {
-      "title": "COMMENTARY: Bullish, not breathless: analysts temper base-metals calls - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUzVRMnp3ZXJWYURONHh2U2lBUjJMem1zZWZJUjJGUzVfOUdDWDFCVGJhX3ZVTU16Y2xvQTlSLXNJQ1VhZWdLVzRIVWNUR1hWV3F2c0dFeFVMZWttQmljYzZXamdObW5aNE0wWlRlMnc4RUN0WW9PdVYwRmVQS3p3SGVCS0NrOW56ZWxCZUJiUUQ1RHpMRHFUMUN5Z3NNVHdDZjFFMXNzYk1yS0tCUmRSQTlB?oc=5",
-      "published": "Tue, 03 Feb 2026 08:00:00 GMT",
+      "title": "Copper remains high despite uncertainty - Recycling International",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMmdmNkJIR296am1XMUtmQ19YenFiOGJrUWlHLTVvLTR0d2EwazQ5cEhJbWYwUERuTlNzendLVy04czI5dUVpRG9jekE0bmZ6TF9jNkUtcHZrTHU4N1hCcWZTRjUtLW11OU9nOWJoUWExVjZUTjlnYW9fbmVhNXlUV3BZZ2syMXRFaHZxUURLd05RbXVJT3FsSVQ1bF8yb081T2R6cmhicFVLcm5wOU94LW0zc1BZcm15QjV3MGQ4OA?oc=5",
+      "published": "Tue, 15 Sep 2026 07:00:00 GMT",
       "topic": "LME copper zinc tin supply demand"
     },
     {
@@ -84,15 +84,15 @@
       "topic": "China industrial economy copper demand"
     },
     {
-      "title": "Won-Dollar Exchange Rate Hits Lowest Level in Two Years and Two Months - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUGlZNlAyaDh2Qk55Zjl6dms3MWRwZ3VaajFyUnNpQnEwSk1reHJCdmxqWV8xUGdqTVdfUEhnaWZsMmJGSGtEYUxSQk1tRlJBZzRfR3VheEYtOGRSd081VVJpUTVJMlNrNENQOUNXWUI5b2Z5WW9CeTkzdVZnUGR1MURhOGpSeHlQV2hHbml3?oc=5",
-      "published": "Mon, 07 Dec 2026 09:15:35 GMT",
+      "title": "Dollar Index Nears 21-Month High; USD/KRW Fluctuates Around 1,324 - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TRFRvbzk4VHVOU0R5UEtKdTF0aXNGZ2VneDIzSDZza2MtM0NXTU13YnUwdFZ2ZEhyR0hjQTlRa2lUSHozeHBKMHlYdERjejhJRFp4SGY3X3F4Nm9oa1pVT1VRN0FHd19NLTl3aVNoLURjbEVJbWc?oc=5",
+      "published": "Tue, 15 Dec 2026 01:35:00 GMT",
       "topic": "USD KRW Federal Reserve interest rates"
     },
     {
-      "title": "Why South Korea’s Currency Is Weak Despite Strong Exports - Korea Economic Institute of America -",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLW4yOHNPcmM5REE2bUE5dHZLSndCeTItYVd2ZjhBYkVNQjk4RzhESXFCNmYyX0JyMktmcEFsUnhYVW5PZlluWVhscXZsY0xNMHdRTWVlaWw2VjJkbFJUNjViMUpwd0Q4YmlVcDVJME5kNEd0LXRRUTRTb1dCZ2NaTmtVTmV5Z2pJLW53?oc=5",
-      "published": "Mon, 04 May 2026 07:00:00 GMT",
+      "title": "Won-Dollar Exchange Rate Hits Lowest Level in Two Years and Two Months - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUGlZNlAyaDh2Qk55Zjl6dms3MWRwZ3VaajFyUnNpQnEwSk1reHJCdmxqWV8xUGdqTVdfUEhnaWZsMmJGSGtEYUxSQk1tRlJBZzRfR3VheEYtOGRSd081VVJpUTVJMlNrNENQOUNXWUI5b2Z5WW9CeTkzdVZnUGR1MURhOGpSeHlQV2hHbml3?oc=5",
+      "published": "Mon, 07 Dec 2026 09:15:35 GMT",
       "topic": "USD KRW Federal Reserve interest rates"
     }
   ],
