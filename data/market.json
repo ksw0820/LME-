@@ -1,5 +1,5 @@
 {
-  "last_checked_kst": "2026-12-20T10:40:27+09:00",
+  "last_checked_kst": "2026-12-21T10:49:13+09:00",
   "fx": {
     "date": "2026-10-29",
     "value": 1336.11,
@@ -24,9 +24,9 @@
   "copper_history": [],
   "news": [
     {
-      "title": "LME Weekly Roundup: Aluminium Extends Slide on Supply Recovery; Copper, Zinc Weighed by Hawkish Fed; Tin, Nickel Edge Higher - ChemAnalyst",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaDJLam92STJUUHgtUDQtellNZktGNDQ5Yk9NUW1aTGZxM25RSm4wM1JrT3JDenhUS3pZRGh0dTV2TTM5dlQxTVBDMXUxMjFLekp5VHNCWjNtVl9pNmRPdGVxQ21pejJpQ2ZBYnl1RU5EOWlUQVk0MUtfakF2Q29CX1IwWC1weGgyVlB2bmFEbGhZUFRpQUcyajYtQlZHVVZPOFlqbGN2clY3SFlaS1VhSw?oc=5",
-      "published": "Mon, 14 Dec 2026 20:05:05 GMT",
+      "title": "Base metals head to LME Week 2026 with record-low TCs, war-hit supply chains - Fastmarkets",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdms4ZHpVSGFORE1Oa2F5V2dvNzlwLTNlM08zN3NVcHVrdUJ2TVFvNXhoQmVrXy1mMzBBdTFVT2Ztb0tzNE8yM1RRQzI0THg4bjhGamxqdnFvTEVNYUNKLTlucUZnYzFDUFd1X0hSTVNaaGJFaWs3UzY4OS1RMS03R1FCWGpPZWU5QXBWeEFjb0ZrVmtpb2VKZlhIX1NnWmgzN1FZWmdTM2ZmRWlOYnRiZWVNRQ?oc=5",
+      "published": "Wed, 14 Oct 2026 07:00:00 GMT",
       "topic": "LME copper zinc tin supply demand"
     },
     {
@@ -36,15 +36,15 @@
       "topic": "LME copper zinc tin supply demand"
     },
     {
-      "title": "Base metals head to LME Week 2026 with record-low TCs, war-hit supply chains - Fastmarkets",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdms4ZHpVSGFORE1Oa2F5V2dvNzlwLTNlM08zN3NVcHVrdUJ2TVFvNXhoQmVrXy1mMzBBdTFVT2Ztb0tzNE8yM1RRQzI0THg4bjhGamxqdnFvTEVNYUNKLTlucUZnYzFDUFd1X0hSTVNaaGJFaWs3UzY4OS1RMS03R1FCWGpPZWU5QXBWeEFjb0ZrVmtpb2VKZlhIX1NnWmgzN1FZWmdTM2ZmRWlOYnRiZWVNRQ?oc=5",
-      "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-      "topic": "LME copper zinc tin supply demand"
-    },
-    {
       "title": "Copper and Zinc Backwardation Is Squeezing Physical Buyers Hardest - StoneX",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeUx6SGZ2cW01bk0wT3RBVmQ5c3BETmVoQVBmbG5CZGZNdWVPNllwLU1XdzVRSFI3a2pRSjNIM2lqOFR0UEF3bWxIYldDTlBjMGMtd1NvVmN2cGduNWthakxFNm5Ob2N3YjBxMzd1bWk5YkdHMEdmX2V0R2JqSk9jUHh1V2s0eE80em1NNFBOSlVJMkRvOTI4NkhJYkpUa3o1aGFzNg?oc=5",
       "published": "Fri, 28 Aug 2026 07:11:04 GMT",
+      "topic": "LME copper zinc tin supply demand"
+    },
+    {
+      "title": "LME Weekly Roundup: Aluminium Extends Slide on Supply Recovery; Copper, Zinc Weighed by Hawkish Fed; Tin, Nickel Edge Higher - ChemAnalyst",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaDJLam92STJUUHgtUDQtellNZktGNDQ5Yk9NUW1aTGZxM25RSm4wM1JrT3JDenhUS3pZRGh0dTV2TTM5dlQxTVBDMXUxMjFLekp5VHNCWjNtVl9pNmRPdGVxQ21pejJpQ2ZBYnl1RU5EOWlUQVk0MUtfakF2Q29CX1IwWC1weGgyVlB2bmFEbGhZUFRpQUcyajYtQlZHVVZPOFlqbGN2clY3SFlaS1VhSw?oc=5",
+      "published": "Mon, 14 Dec 2026 20:05:05 GMT",
       "topic": "LME copper zinc tin supply demand"
     },
     {
@@ -66,6 +66,12 @@
       "topic": "China industrial economy copper demand"
     },
     {
+      "title": "Copper Sinks to Four-Month Low on Tech Rout, China Growth Woes - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWjdpOC1tNy1RZ2I5cnVybXA2SmJtbUdZVmhrVUoyLXIyQVZPVXU5dnMzLWhna0VkT2xIYVhLRTc2SE52cDdRd1BFeU5lNHc4WjZMZUxoSFRIeXM2WDJRclRiMUl5Y2p2Z3N1RjhEcGpXY3IxLU1JamZoYTBaekVYcDAxSFpoTzNvdHVCSWVjd2RYcnYzZWU1X0JaWGswRUw3ckxtbnhISFJ6Z2F2blY3Q3Bn?oc=5",
+      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "topic": "China industrial economy copper demand"
+    },
+    {
       "title": "Supply surplus, China demand & market risks - FXStreet",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRWlxS3F4T3U5RW1uaGNqRldvNy02M195TTR6Y2pDYVM1TzQtRDRsb0ZkNHU1RUszUklqeHFhYkROLU1MM1lfU1RkcUxBMTJ1Ny04RGFNbGlySmxWLWVFYVEtN0NLNG5wVERNcG11T1JMNlIwVkN0S0tPNnRtakR5MTNmMTc4Qy1RTnRPSUpYaXk5WjJjb0Z5QXpSZ2JsdkNWMDJGSEtrVGUxYU50My15X0VaWDhUZmhkMXlNelZyNTBvNjlC?oc=5",
       "published": "Thu, 12 Nov 2026 08:00:00 GMT",
@@ -75,12 +81,6 @@
       "title": "Can China’s Copper Demand Reverse the US Tariff Trade as AI Market Optimism Fades? - Modern Diplomacy",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZGtaQy14eDZBT3B0YjZabHVWLWFUVGhlZC1GMGNpZXh5VVZ1THNsSldqNEhCQ3pobm1iM0ItYWtUV0hETTQ3Q3JRX2JKZS02azlGa090RHJZYXFlS2J6NDRrUzVvOE00ZTgwUHpCMmwxVnVTMDJaekNJU0tuUnlFR3EzU1FfWGNyWWlRUC1FYWtJM1RjeTh0YzF3STlGVlJYTUZubU9jVi1jWEV5UEJyemZsbzRueXRqZ3dB?oc=5",
       "published": "Tue, 10 Nov 2026 08:00:00 GMT",
-      "topic": "China industrial economy copper demand"
-    },
-    {
-      "title": "Economic and commodity outlook - BHP",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcGtKLVd3cnR1clZnanZ2ajZzU3ZpOXJxRVFjdFc0UjhVWW9OblVrQWMwTV9Fb0lmTTJBcDVlQkYzNkVnTmk1NVh5QnV0OWU2LWxfQTluNHU4Q1paRUt0d2lQRmlqZlFuSnpyNkVjbzlUbmdjeDVkVjBNeUV5RUM4MU4xV0tMdWR2U1NuSURMa21ZNmdjSXZJbVNJYzVpYV95a3BDXzJaalVteU1tV1YyX2dzQjV1eFJvVTRWUS16YzNCdFVBcWU4SThvTQ?oc=5",
-      "published": "Tue, 18 Aug 2026 07:00:00 GMT",
       "topic": "China industrial economy copper demand"
     },
     {
