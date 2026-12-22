@@ -1,5 +1,5 @@
 {
-  "last_checked_kst": "2026-12-21T10:49:13+09:00",
+  "last_checked_kst": "2026-12-22T12:41:19+09:00",
   "fx": {
     "date": "2026-10-29",
     "value": 1336.11,
@@ -24,21 +24,15 @@
   "copper_history": [],
   "news": [
     {
-      "title": "Base metals head to LME Week 2026 with record-low TCs, war-hit supply chains - Fastmarkets",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdms4ZHpVSGFORE1Oa2F5V2dvNzlwLTNlM08zN3NVcHVrdUJ2TVFvNXhoQmVrXy1mMzBBdTFVT2Ztb0tzNE8yM1RRQzI0THg4bjhGamxqdnFvTEVNYUNKLTlucUZnYzFDUFd1X0hSTVNaaGJFaWs3UzY4OS1RMS03R1FCWGpPZWU5QXBWeEFjb0ZrVmtpb2VKZlhIX1NnWmgzN1FZWmdTM2ZmRWlOYnRiZWVNRQ?oc=5",
-      "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-      "topic": "LME copper zinc tin supply demand"
-    },
-    {
       "title": "Where are Base Metals Heading in 2027? - Webull",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsNGQxNlRKaEJRamU3SjQwdkRwLXJHUDBuaFNzRXVCaXpMMFVsOXRUdzltaW1TbzJLdWtmNU5Rb002Y0c1S19CZHJFLTk0dTBHRG9ZdmZSVC0?oc=5",
       "published": "Fri, 04 Dec 2026 08:00:00 GMT",
       "topic": "LME copper zinc tin supply demand"
     },
     {
-      "title": "Copper and Zinc Backwardation Is Squeezing Physical Buyers Hardest - StoneX",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeUx6SGZ2cW01bk0wT3RBVmQ5c3BETmVoQVBmbG5CZGZNdWVPNllwLU1XdzVRSFI3a2pRSjNIM2lqOFR0UEF3bWxIYldDTlBjMGMtd1NvVmN2cGduNWthakxFNm5Ob2N3YjBxMzd1bWk5YkdHMEdmX2V0R2JqSk9jUHh1V2s0eE80em1NNFBOSlVJMkRvOTI4NkhJYkpUa3o1aGFzNg?oc=5",
-      "published": "Fri, 28 Aug 2026 07:11:04 GMT",
+      "title": "Base metals head to LME Week 2026 with record-low TCs, war-hit supply chains - Fastmarkets",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdms4ZHpVSGFORE1Oa2F5V2dvNzlwLTNlM08zN3NVcHVrdUJ2TVFvNXhoQmVrXy1mMzBBdTFVT2Ztb0tzNE8yM1RRQzI0THg4bjhGamxqdnFvTEVNYUNKLTlucUZnYzFDUFd1X0hSTVNaaGJFaWs3UzY4OS1RMS03R1FCWGpPZWU5QXBWeEFjb0ZrVmtpb2VKZlhIX1NnWmgzN1FZWmdTM2ZmRWlOYnRiZWVNRQ?oc=5",
+      "published": "Wed, 14 Oct 2026 07:00:00 GMT",
       "topic": "LME copper zinc tin supply demand"
     },
     {
@@ -48,16 +42,16 @@
       "topic": "LME copper zinc tin supply demand"
     },
     {
+      "title": "Copper and Zinc Backwardation Is Squeezing Physical Buyers Hardest - StoneX",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeUx6SGZ2cW01bk0wT3RBVmQ5c3BETmVoQVBmbG5CZGZNdWVPNllwLU1XdzVRSFI3a2pRSjNIM2lqOFR0UEF3bWxIYldDTlBjMGMtd1NvVmN2cGduNWthakxFNm5Ob2N3YjBxMzd1bWk5YkdHMEdmX2V0R2JqSk9jUHh1V2s0eE80em1NNFBOSlVJMkRvOTI4NkhJYkpUa3o1aGFzNg?oc=5",
+      "published": "Fri, 28 Aug 2026 07:11:04 GMT",
+      "topic": "LME copper zinc tin supply demand"
+    },
+    {
       "title": "Copper price falls as LME stocks edge higher and mine supply concerns ease - Mining.com",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdGVWWmtkd25XM2JwT1ctTktBRGxiSHkzS09tVXhKV1dCaGlrWnZ0SnBLSWlRY25hWEFRN0tLblNVQ25QZzU0a1RJVDRBcENBcElENmJMT1MxODJ0aUtLUjByZ3kzMzhyZ0pmS0lnUXJ5cldRY0lob1BRTU1fSHRiUXV1ejdtUlZJXzFvdWJiRUZ6MThqbUIwd1ZIWmtkS1ZuZ3NJYQ?oc=5",
       "published": "Mon, 19 Oct 2026 07:00:00 GMT",
       "topic": "LME copper zinc tin supply demand"
-    },
-    {
-      "title": "Copper hits one-year low as weak Chinese data deepen industrial demand concerns - Economies.com",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTGkzejdJS1lJcVJqamY4LUczeE11OUZMZWdaVmlCM3BsSHI1bjNDRldpNjJjVEhqMXBDblFEZHBNY0V1ZUFyam9tRkdRUVVIR2tVb0s1ZlJ4Mmswb0NVM01hNVBRUnUxNUhxQVBoM3VUNHNxSlJobEJWRmktbGNUYWs4QmYtOXg0SFBmeEQzb25oc18tTnVYYWJ4QWJmaEpGWkNiZFdkZExtYlRNbHZEMVFMM3BmNlpfTzJHNDI2SXVtOWVzbllGTzdWbHdOS3N5UnFZ?oc=5",
-      "published": "Tue, 15 Dec 2026 19:22:17 GMT",
-      "topic": "China industrial economy copper demand"
     },
     {
       "title": "The Changing Nature of China’s Influence on Commodity Markets - CME Group",
@@ -69,6 +63,12 @@
       "title": "Copper Sinks to Four-Month Low on Tech Rout, China Growth Woes - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWjdpOC1tNy1RZ2I5cnVybXA2SmJtbUdZVmhrVUoyLXIyQVZPVXU5dnMzLWhna0VkT2xIYVhLRTc2SE52cDdRd1BFeU5lNHc4WjZMZUxoSFRIeXM2WDJRclRiMUl5Y2p2Z3N1RjhEcGpXY3IxLU1JamZoYTBaekVYcDAxSFpoTzNvdHVCSWVjd2RYcnYzZWU1X0JaWGswRUw3ckxtbnhISFJ6Z2F2blY3Q3Bn?oc=5",
       "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "topic": "China industrial economy copper demand"
+    },
+    {
+      "title": "AI Meets Scarcity: The Copper Trade Is Becoming a Battle for Physical Metal - The Dark Side Of The Boom",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZzlzd19aSWJXY0dOeU5kN1dxeE9uMTBaeWpCbmF4eFFraENLWTIwV1NUVjJZTlFxTTd1N3VGcS1DNnU0RG5UMlB0THlDblJHWlo3NVVjeFJwOEZRaEhIT1NNS0twVUhBMHhfUFFfSHUwN3dDM2Y4NTN6TGp4VzdXbkdJX2I?oc=5",
+      "published": "Wed, 21 Oct 2026 07:00:00 GMT",
       "topic": "China industrial economy copper demand"
     },
     {
@@ -84,15 +84,15 @@
       "topic": "China industrial economy copper demand"
     },
     {
-      "title": "Dollar Index Nears 21-Month High; USD/KRW Fluctuates Around 1,324 - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TRFRvbzk4VHVOU0R5UEtKdTF0aXNGZ2VneDIzSDZza2MtM0NXTU13YnUwdFZ2ZEhyR0hjQTlRa2lUSHozeHBKMHlYdERjejhJRFp4SGY3X3F4Nm9oa1pVT1VRN0FHd19NLTl3aVNoLURjbEVJbWc?oc=5",
-      "published": "Tue, 15 Dec 2026 01:35:00 GMT",
-      "topic": "USD KRW Federal Reserve interest rates"
-    },
-    {
       "title": "Won-Dollar Exchange Rate Hits Lowest Level in Two Years and Two Months - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUGlZNlAyaDh2Qk55Zjl6dms3MWRwZ3VaajFyUnNpQnEwSk1reHJCdmxqWV8xUGdqTVdfUEhnaWZsMmJGSGtEYUxSQk1tRlJBZzRfR3VheEYtOGRSd081VVJpUTVJMlNrNENQOUNXWUI5b2Z5WW9CeTkzdVZnUGR1MURhOGpSeHlQV2hHbml3?oc=5",
       "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "topic": "USD KRW Federal Reserve interest rates"
+    },
+    {
+      "title": "Dollar Index Nears 21-Month High; USD/KRW Fluctuates Around 1,324 - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TRFRvbzk4VHVOU0R5UEtKdTF0aXNGZ2VneDIzSDZza2MtM0NXTU13YnUwdFZ2ZEhyR0hjQTlRa2lUSHozeHBKMHlYdERjejhJRFp4SGY3X3F4Nm9oa1pVT1VRN0FHd19NLTl3aVNoLURjbEVJbWc?oc=5",
+      "published": "Tue, 15 Dec 2026 01:35:00 GMT",
       "topic": "USD KRW Federal Reserve interest rates"
     }
   ],
